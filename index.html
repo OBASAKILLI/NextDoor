@@ -3,8 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nextdoor Homecare LLC provides RN-led skilled nursing across all North Carolina counties and home aide services across 11 Piedmont and Triangle counties. Call (336) 263-1369 or (919) 381-0430 for a free in-home consultation.">
+    <meta name="description" content="Nextdoor Homecare LLC is an RN-owned North Carolina home care agency providing in-home aide, companion, sitter, respite, and skilled nursing services.">
     <title>Nextdoor Homecare LLC | Care Close to Home — North Carolina</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://nextdoorhomecarellc.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nextdoor Homecare LLC | RN-Owned Home Care in North Carolina">
+    <meta property="og:description" content="Born at the bedside. RN-led in-home aide, companion, sitter, respite, and skilled nursing services across North Carolina. Call (336) 263-1369 or (919) 381-0430 for a free in-home consultation.">
+    <meta property="og:url" content="https://nextdoorhomecarellc.com/">
+    <meta property="og:image" content="https://nextdoorhomecarellc.com/home.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nextdoor Homecare LLC | Care Close to Home">
+    <meta name="twitter:description" content="RN-owned home care in North Carolina: in-home aide services across 11 counties and skilled nursing statewide.">
+    <meta name="twitter:image" content="https://nextdoorhomecarellc.com/home.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "HomeHealthCare",
+          "name": "Nextdoor Homecare LLC",
+          "url": "https://nextdoorhomecarellc.com/",
+          "logo": "https://nextdoorhomecarellc.com/logo.jpeg",
+          "image": "https://nextdoorhomecarellc.com/home.jpg",
+          "description": "RN-owned North Carolina home care agency offering in-home aide, companion, sitter, respite, and skilled nursing services overseen by a supervising registered nurse.",
+          "email": "nextdoorhomecarellc@gmail.com",
+          "telephone": ["+1-336-263-1369", "+1-919-381-0430"],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "500 S Main St, Suite 300",
+            "addressLocality": "Burlington",
+            "addressRegion": "NC",
+            "postalCode": "27215",
+            "addressCountry": "US"
+          },
+          "areaServed": {
+            "@type": "State",
+            "name": "North Carolina"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What makes Nextdoor Homecare different from a standard home care agency?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nextdoor Homecare LLC is an RN-owned agency founded by a registered nurse with over five years of bedside clinical experience. A supervising RN oversees every client's plan of care, and caregivers are screened and trained."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which counties do you cover for nursing vs. home aides?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Skilled nursing services are available across all 100 North Carolina counties. In-home aide, companion, sitter, and respite services cover Alamance, Caswell, Chatham, Davidson, Durham, Forsyth, Guilford, Orange, Randolph, Rockingham, and Wake counties."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you only serve seniors, or can you care for younger individuals and children?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nextdoor Homecare LLC helps families, seniors, and individuals of all ages — including aging parents, children with ongoing care needs, and family caregivers needing respite."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -17,8 +86,8 @@
             --navy: #1B3347;
             --navy-deep: #122434;
             --amber: #D47A2C;
-            --amber-dark: #B6641D;
-            --amber-soft: rgba(212, 122, 44, 0.14);
+            --amber-dark: #A3500D;
+            --amber-soft: rgba(163, 80, 13, 0.12);
 
             /* Warm editorial surfaces */
             --cream: #F4EFE6;
@@ -102,6 +171,7 @@
         img {
             display: block;
             max-width: 100%;
+            height: auto;
         }
 
         a {
@@ -568,6 +638,7 @@
 
         .hero-photo-frame img {
             width: 100%;
+            height: auto;
             aspect-ratio: 16 / 10;
             object-fit: cover;
             object-position: center 20%;
@@ -738,6 +809,7 @@
 
         .promise-photo-wrap img {
             width: 100%;
+            height: auto;
             aspect-ratio: 4 / 5;
             object-fit: cover;
             object-position: center top;
@@ -781,27 +853,50 @@
         .promise-copy h2 {
             font-size: clamp(1.9rem, 3.2vw, 2.75rem);
             margin-top: 0.65rem;
-            margin-bottom: 1.25rem;
+            margin-bottom: 1.15rem;
         }
 
         .promise-copy .lead {
-            font-size: 1.07rem;
+            font-size: 1.05rem;
             color: var(--ink-muted);
-            margin-bottom: 1.75rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .founder-story-card {
+            background: var(--cream-light);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--teal);
+            border-radius: var(--radius-md);
+            padding: 1.35rem 1.45rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .founder-story-card blockquote {
+            font-size: 0.98rem;
+            color: var(--ink);
+            line-height: 1.68;
+            margin-bottom: 0.65rem;
+        }
+
+        .founder-story-attrib {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: var(--teal);
         }
 
         .promise-pillars {
             list-style: none;
             display: grid;
-            gap: 0.9rem;
-            margin-bottom: 2.25rem;
+            gap: 0.85rem;
+            margin-bottom: 1.75rem;
         }
 
         .promise-pillar {
             display: flex;
             align-items: center;
             gap: 0.9rem;
-            padding: 0.9rem 1.1rem;
+            padding: 0.85rem 1.1rem;
             background: var(--cream-light);
             border: 1px solid var(--border);
             border-radius: var(--radius-sm);
@@ -813,7 +908,7 @@
             width: 11px;
             height: 11px;
             border-radius: 50%;
-            background: var(--amber);
+            background: var(--amber-dark);
             flex-shrink: 0;
             box-shadow: 0 0 0 4px var(--amber-soft);
         }
@@ -942,11 +1037,12 @@
         .service-badge.highlight {
             background: var(--amber-soft);
             color: var(--amber-dark);
-            border-color: transparent;
+            border-color: rgba(163, 80, 13, 0.25);
         }
 
         [data-theme="dark"] .service-badge.highlight {
             color: #F4B47B;
+            border-color: transparent;
         }
 
         .service-card h3 {
@@ -1242,7 +1338,7 @@
         }
 
         .coverage-result.nursing-only {
-            border-left-color: var(--amber);
+            border-left-color: var(--amber-dark);
         }
 
         .coverage-status {
@@ -1293,7 +1389,7 @@
             width: 44px;
             height: 44px;
             border-radius: 50%;
-            background: var(--amber);
+            background: #A3500D;
             color: #FFFFFF;
             font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 1.15rem;
@@ -1302,7 +1398,7 @@
             align-items: center;
             justify-content: center;
             margin-bottom: 1.25rem;
-            box-shadow: 0 6px 16px rgba(212, 122, 44, 0.28);
+            box-shadow: 0 6px 16px rgba(163, 80, 13, 0.25);
         }
 
         .step-card h3 {
@@ -1313,31 +1409,6 @@
         .step-card p {
             color: var(--ink-muted);
             font-size: 0.96rem;
-        }
-
-        .steps-cta-banner {
-            margin-top: 2.25rem;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-md);
-            padding: 1.4rem 1.85rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .steps-cta-banner p {
-            font-weight: 600;
-            color: var(--ink);
-        }
-
-        .steps-cta-banner span {
-            display: block;
-            font-weight: 400;
-            font-size: 0.92rem;
-            color: var(--ink-muted);
         }
 
         /* =========================================
@@ -1608,8 +1679,38 @@
             resize: vertical;
         }
 
+        .service-availability-alert {
+            display: none;
+            margin-top: 0.95rem;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-sm);
+            background: var(--amber-soft);
+            border-left: 3px solid var(--amber-dark);
+            color: var(--ink);
+            font-size: 0.88rem;
+            line-height: 1.45;
+        }
+
+        .service-availability-alert.visible {
+            display: block;
+        }
+
+        [data-theme="dark"] .service-availability-alert {
+            border-left-color: #E59148;
+        }
+
+        .form-hipaa-note {
+            margin-top: 0.95rem;
+            padding: 0.75rem 0.95rem;
+            border-radius: var(--radius-sm);
+            background: var(--cream-light);
+            border: 1px solid var(--border);
+            font-size: 0.82rem;
+            color: var(--ink-muted);
+        }
+
         .form-submit-row {
-            margin-top: 1.25rem;
+            margin-top: 1.15rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -1620,6 +1721,11 @@
         .form-privacy-note {
             font-size: 0.82rem;
             color: var(--ink-subtle);
+        }
+
+        .form-privacy-note a {
+            color: var(--teal);
+            font-weight: 600;
         }
 
         .form-confirmation {
@@ -1651,6 +1757,21 @@
             display: flex;
             flex-wrap: wrap;
             gap: 0.75rem;
+        }
+
+        .emergency-banner {
+            margin-top: 1.5rem;
+            padding: 1rem 1.35rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--amber-dark);
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+            color: var(--ink-muted);
+        }
+
+        .emergency-banner strong {
+            color: var(--ink);
         }
 
         /* =========================================
@@ -1894,21 +2015,10 @@
             display: none;
         }
 
-        /* Subtle scroll reveal */
+        /* Progressive section hook (never hides content) */
         .reveal {
             opacity: 1;
             transform: none;
-            transition: opacity 0.45s ease, transform 0.45s ease;
-        }
-
-        .js-ready .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-        }
-
-        .js-ready .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
         }
 
         /* =========================================
@@ -2241,26 +2351,6 @@
                 font-size: 0.9rem;
             }
 
-            .steps-cta-banner {
-                padding: 1.2rem;
-                gap: 1rem;
-            }
-
-            .steps-cta-banner > div {
-                width: 100%;
-                display: grid !important;
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 0.55rem !important;
-            }
-
-            .steps-cta-banner .btn {
-                width: 100%;
-                min-height: 44px;
-                font-size: 0.8rem;
-                padding: 0.6rem 0.45rem;
-                white-space: nowrap;
-            }
-
             /* FAQ & Zero-Zoom Form Inputs */
             .payment-card {
                 padding: 1.35rem;
@@ -2394,7 +2484,6 @@
             }
 
             .hero-call-pair .btn,
-            .steps-cta-banner .btn,
             .mobile-sticky-bar .btn {
                 font-size: 0.74rem;
             }
@@ -2407,10 +2496,6 @@
             *, *::before, *::after {
                 transition: none !important;
                 animation: none !important;
-            }
-            .js-ready .reveal {
-                opacity: 1;
-                transform: none;
             }
         }
     </style>
@@ -2446,7 +2531,7 @@
         <div class="container">
             <nav class="nav-bar" aria-label="Primary Navigation">
                 <a href="#" class="brand-logo" aria-label="Nextdoor Homecare LLC Home">
-                    <img src="logo.jpeg" alt="Nextdoor Homecare LLC">
+                    <img src="logo.jpeg" alt="Nextdoor Homecare LLC" width="987" height="284">
                 </a>
 
                 <ul class="nav-links">
@@ -2537,10 +2622,10 @@
 
                 <div class="hero-media">
                     <div class="hero-photo-frame">
-                        <img src="home.jpg" alt="Registered nurse providing attentive in-home care to a client">
+                        <img src="home.jpg" alt="Registered nurse providing attentive in-home care to a client" width="1392" height="752" decoding="async">
                         <span class="hero-photo-pill">
                             <span class="hero-badge-dot" aria-hidden="true"></span>
-                            Care close to home &bull; RN-Led
+                            Care close to home &bull; RN-Owned
                         </span>
                     </div>
                     <div class="hero-callout-card">
@@ -2561,8 +2646,8 @@
         <section class="credibility-band" aria-label="Agency highlights">
             <div class="container credibility-grid">
                 <div class="cred-item">
-                    <div class="cred-value">RN<span>-Led</span></div>
-                    <div class="cred-label">Founded by a registered nurse with acute and medical-surgical experience.</div>
+                    <div class="cred-value">RN<span>-Owned</span></div>
+                    <div class="cred-label">Founded at the bedside by a registered nurse with 5+ years of clinical experience.</div>
                 </div>
                 <div class="cred-item">
                     <div class="cred-value">All 100 <span>Counties</span></div>
@@ -2570,7 +2655,7 @@
                 </div>
                 <div class="cred-item">
                     <div class="cred-value">11 <span>Counties</span></div>
-                    <div class="cred-label">Dedicated home aide, sitter, companion, and respite care across Piedmont &amp; Triangle NC.</div>
+                    <div class="cred-label">Dedicated in-home aide, sitter, companion, and respite care across Piedmont &amp; Triangle NC.</div>
                 </div>
                 <div class="cred-item">
                     <div class="cred-value">Free <span>Consult</span></div>
@@ -2579,33 +2664,39 @@
             </div>
         </section>
 
-        <!-- OUR PROMISE & CLINICAL LEADERSHIP -->
+        <!-- OUR PROMISE & FOUNDER STORY -->
         <section class="section section-surface" id="promise">
             <div class="container promise-grid">
                 <div class="promise-media reveal">
                     <div class="promise-photo-wrap">
-                        <img src="homecare.jpg" alt="Registered nurse comforting a client at home">
+                        <img src="homecare.jpg" alt="Registered nurse comforting a client at home" width="784" height="1168" loading="lazy" decoding="async">
                         <div class="promise-photo-caption">
                             <div class="promise-photo-icon">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
                             </div>
                             <div>
                                 <strong>Supervising RN Oversight</strong>
-                                <span>Clinical structure paired with warm, everyday care</span>
+                                <span>Nursing standards first, built around your routine</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <div class="promise-copy reveal">
-                    <span class="eyebrow">Our Promise</span>
+                    <span class="eyebrow">About Nextdoor Homecare LLC</span>
                     <h2>Care that feels like family, supervised like a hospital.</h2>
-                    <p class="lead">Nextdoor Homecare LLC was founded by a registered nurse with a background in acute and medical-surgical care. Every client's plan of care is overseen by a supervising RN, so your loved one gets warm, steady help at home and you get peace of mind.</p>
+
+                    <div class="founder-story-card">
+                        <blockquote>&ldquo;Nextdoor Homecare was born at the bedside. After more than five years as a registered nurse, I watched families struggle to find a caring, trusted caregiver so a loved one could stay at home. No family should face that alone.&rdquo;</blockquote>
+                        <div class="founder-story-attrib">Founder &amp; Registered Nurse &bull; RN-Owned Agency</div>
+                    </div>
+
+                    <p class="lead">As an RN-owned agency with acute and medical-surgical nursing experience, we put nursing standards first. Our promise is to help your loved one stay safe and comfortable at home for as long as possible, and to give you peace of mind.</p>
 
                     <ul class="promise-pillars">
                         <li class="promise-pillar">
                             <span class="pillar-dot" aria-hidden="true"></span>
-                            Nurse-led oversight of every care plan
+                            Supervising RN oversight of every plan of care
                         </li>
                         <li class="promise-pillar">
                             <span class="pillar-dot" aria-hidden="true"></span>
@@ -2613,32 +2704,32 @@
                         </li>
                         <li class="promise-pillar">
                             <span class="pillar-dot" aria-hidden="true"></span>
-                            Care that fits your family's routine
+                            In-home aide, companion, sitter, respite &amp; nursing built around your routine
                         </li>
                     </ul>
 
                     <!-- Agency Philosophy Tabs -->
                     <div class="ethos-box">
                         <div class="ethos-tabs" role="tablist" aria-label="Agency standards">
-                            <button type="button" class="ethos-tab active" role="tab" aria-selected="true" data-tab="mission">Mission &amp; Licensure</button>
-                            <button type="button" class="ethos-tab" role="tab" aria-selected="false" data-tab="vision">Our Vision</button>
-                            <button type="button" class="ethos-tab" role="tab" aria-selected="false" data-tab="values">Core Values</button>
+                            <button type="button" class="ethos-tab active" role="tab" id="ethosTabMission" aria-selected="true" aria-controls="tab-mission" tabindex="0" data-tab="mission">Mission &amp; Licensure</button>
+                            <button type="button" class="ethos-tab" role="tab" id="ethosTabVision" aria-selected="false" aria-controls="tab-vision" tabindex="-1" data-tab="vision">Our Vision</button>
+                            <button type="button" class="ethos-tab" role="tab" id="ethosTabValues" aria-selected="false" aria-controls="tab-values" tabindex="-1" data-tab="values">Core Values</button>
                         </div>
-                        <div class="ethos-panel active" id="tab-mission" role="tabpanel">
-                            <p>We provide safe, comprehensive, and person-centered home care in compliance with the North Carolina Home Care Licensure Rules (<strong>10A NCAC 13J</strong>) and HIPAA privacy protections — building individualized care plans based on assessed clinical and daily living needs.</p>
+                        <div class="ethos-panel active" id="tab-mission" role="tabpanel" aria-labelledby="ethosTabMission">
+                            <p>We provide safe, comprehensive, and person-centered home care in compliance with the North Carolina Home Care Licensure Rules (<strong>10A NCAC 13J</strong>) and client privacy protections — building individualized care plans based on assessed clinical and daily living needs.</p>
                         </div>
-                        <div class="ethos-panel" id="tab-vision" role="tabpanel">
-                            <p>We envision a North Carolina community where every individual — whether managing recovery, aging at home, or living with ongoing health needs — experiences clinical excellence and the dignity of warm, dependable care in their own home.</p>
+                        <div class="ethos-panel" id="tab-vision" role="tabpanel" aria-labelledby="ethosTabVision" hidden>
+                            <p>We envision a North Carolina community where every individual — whether managing recovery, aging at home, or living with ongoing health needs — experiences nursing-first care and the dignity of staying safely at home.</p>
                         </div>
-                        <div class="ethos-panel" id="tab-values" role="tabpanel">
+                        <div class="ethos-panel" id="tab-values" role="tabpanel" aria-labelledby="ethosTabValues" hidden>
                             <p>Every visit is shaped by standards that protect client safety, dignity, and clear communication with families and physicians.</p>
                             <div class="values-inline">
                                 <span class="value-tag">Compassion</span>
-                                <span class="value-tag">Clinical Excellence</span>
+                                <span class="value-tag">Nursing Standards</span>
                                 <span class="value-tag">Integrity</span>
                                 <span class="value-tag">Respect</span>
                                 <span class="value-tag">Collaboration</span>
-                                <span class="value-tag">Community Engagement</span>
+                                <span class="value-tag">Family Peace of Mind</span>
                             </div>
                         </div>
                     </div>
@@ -2663,9 +2754,9 @@
                             </div>
                             <span class="service-badge">11 NC Counties</span>
                         </div>
-                        <h3>Home aide services</h3>
+                        <h3>In-home aide services</h3>
                         <div class="service-rule"></div>
-                        <p>Companion care, sitter services, and respite care, including meal preparation, light housekeeping, safety and supervision, and relief for family caregivers.</p>
+                        <p>In-home aide, companion care, sitter services, and respite care — including meal preparation, light housekeeping, safety and supervision, and relief for family caregivers, built around your routine.</p>
                         <ul class="service-list">
                             <li>
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -2838,32 +2929,19 @@
                     </div>
 
                     <aside class="coverage-checker reveal" aria-label="Check service availability by county">
-                        <span class="eyebrow">Coverage Lookup</span>
+                        <span class="eyebrow">All 100 NC Counties Lookup</span>
                         <h3>Check your North Carolina county</h3>
-                        <p>Select your county to confirm whether both Home Aide and Skilled Nursing services or statewide RN Nursing apply in your area.</p>
+                        <p>Choose any of North Carolina's 100 counties below to verify whether both In-Home Aide and Skilled Nursing services or statewide RN Nursing apply in your area.</p>
 
                         <label for="countyLookupSelect" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Select North Carolina County</label>
-                        <select id="countyLookupSelect" class="county-select">
-                            <option value="Alamance" selected>Alamance County</option>
-                            <option value="Caswell">Caswell County</option>
-                            <option value="Chatham">Chatham County</option>
-                            <option value="Davidson">Davidson County</option>
-                            <option value="Durham">Durham County</option>
-                            <option value="Forsyth">Forsyth County</option>
-                            <option value="Guilford">Guilford County</option>
-                            <option value="Orange">Orange County</option>
-                            <option value="Randolph">Randolph County</option>
-                            <option value="Rockingham">Rockingham County</option>
-                            <option value="Wake">Wake County</option>
-                            <option value="Other NC">Another North Carolina County</option>
-                        </select>
+                        <select id="countyLookupSelect" class="county-select"></select>
 
                         <div class="coverage-result" id="coverageResult">
                             <div class="coverage-status" id="coverageStatus">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                                 Full Coverage: Home Aides &amp; Nursing
                             </div>
-                            <p id="coverageDescription">Both <strong>RN-led Skilled Nursing</strong> and <strong>Home Aide Services</strong> are available in <strong>Alamance County</strong>.</p>
+                            <p id="coverageDescription">Both <strong>RN-led Skilled Nursing</strong> and <strong>In-Home Aide Services</strong> are available in <strong>Alamance County</strong>.</p>
                             <a href="#contact" class="btn btn-primary btn-sm" id="coverageBookBtn">Request Alamance Consult</a>
                         </div>
                     </aside>
@@ -2899,17 +2977,6 @@
                         <p>We match a caregiver, start service, and keep checking in so the plan stays a good fit.</p>
                     </div>
                 </div>
-
-                <div class="steps-cta-banner reveal">
-                    <p>
-                        Have immediate questions before scheduling?
-                        <span>Speak directly with our team for a free, no-obligation in-home consultation.</span>
-                    </p>
-                    <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-                        <a href="tel:+13362631369" class="btn btn-navy btn-sm">Call (336) 263-1369</a>
-                        <a href="tel:+19193810430" class="btn btn-outline btn-sm">Call (919) 381-0430</a>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -2917,9 +2984,9 @@
         <section class="section section-surface" id="faq">
             <div class="container faq-layout">
                 <div class="payment-card reveal">
-                    <span class="eyebrow">Payment &amp; Coverage</span>
-                    <h3>Flexible care planning options</h3>
-                    <p>We help families understand funding and payment pathways transparently during your free in-home consultation — with zero surprise fees.</p>
+                    <span class="eyebrow">Payment &amp; Planning</span>
+                    <h3>Transparent care &amp; payment guidance</h3>
+                    <p>Every family's care schedule and budget are unique. During your free in-home consultation, our team explains available payment pathways and written rate options upfront — with zero obligation.</p>
 
                     <ul class="payment-list">
                         <li>
@@ -2928,19 +2995,11 @@
                         </li>
                         <li>
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                            Long-Term Care Insurance
-                        </li>
-                        <li>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                            Medicaid Waiver Programs
-                        </li>
-                        <li>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                            Veterans Benefits (VA)
+                            Long-Term Care Insurance Support
                         </li>
                     </ul>
 
-                    <a href="#contact" class="btn btn-primary btn-sm" style="width:100%;">Ask About Coverage</a>
+                    <a href="#contact" class="btn btn-primary btn-sm" style="width:100%;">Discuss Coverage &amp; Rates</a>
                 </div>
 
                 <div>
@@ -2951,52 +3010,52 @@
 
                     <div class="faq-list" id="faqAccordion">
                         <div class="faq-item open">
-                            <button type="button" class="faq-trigger" aria-expanded="true">
+                            <button type="button" class="faq-trigger" id="faqBtn1" aria-expanded="true" aria-controls="faqAns1">
                                 What makes Nextdoor Homecare different from a standard home care agency?
                                 <span class="faq-icon" aria-hidden="true">+</span>
                             </button>
-                            <div class="faq-answer">
-                                Nextdoor Homecare LLC was founded by a registered nurse with an acute and medical-surgical nursing background. A supervising RN directs every single client's plan of care — whether you use a home aide, a nurse, or both — and every caregiver is screened, trained, and competency-checked.
+                            <div class="faq-answer" id="faqAns1" role="region" aria-labelledby="faqBtn1">
+                                Nextdoor Homecare LLC is an RN-owned agency born at the bedside after more than five years of clinical nursing practice. We put nursing standards first: a supervising RN oversees every client's plan of care, and caregivers are screened and trained to treat your loved one like family.
                             </div>
                         </div>
 
                         <div class="faq-item">
-                            <button type="button" class="faq-trigger" aria-expanded="false">
+                            <button type="button" class="faq-trigger" id="faqBtn2" aria-expanded="false" aria-controls="faqAns2">
                                 Which counties do you cover for nursing vs. home aides?
                                 <span class="faq-icon" aria-hidden="true">+</span>
                             </button>
-                            <div class="faq-answer">
-                                Our <strong>skilled nursing services</strong> are available across <strong>all 100 North Carolina counties</strong>. Our <strong>home aide services</strong> (companion care, sitter services, light housekeeping, meal preparation, and respite relief) serve <strong>Alamance, Caswell, Chatham, Davidson, Durham, Forsyth, Guilford, Orange, Randolph, Rockingham, and Wake counties</strong>.
+                            <div class="faq-answer" id="faqAns2" role="region" aria-labelledby="faqBtn2">
+                                Our <strong>skilled nursing services</strong> are available across <strong>all 100 North Carolina counties</strong>. Our <strong>in-home aide services</strong> (companion care, sitter services, light housekeeping, meal preparation, and respite relief) serve <strong>Alamance, Caswell, Chatham, Davidson, Durham, Forsyth, Guilford, Orange, Randolph, Rockingham, and Wake counties</strong>.
                             </div>
                         </div>
 
                         <div class="faq-item">
-                            <button type="button" class="faq-trigger" aria-expanded="false">
+                            <button type="button" class="faq-trigger" id="faqBtn3" aria-expanded="false" aria-controls="faqAns3">
                                 Do you only serve seniors, or can you care for younger individuals and children?
                                 <span class="faq-icon" aria-hidden="true">+</span>
                             </button>
-                            <div class="faq-answer">
+                            <div class="faq-answer" id="faqAns3" role="region" aria-labelledby="faqBtn3">
                                 We help families, seniors, and individuals of all ages — whether it's an aging parent wanting to stay comfortably at home, a child with ongoing care needs, or a family caregiver who needs reliable respite support.
                             </div>
                         </div>
 
                         <div class="faq-item">
-                            <button type="button" class="faq-trigger" aria-expanded="false">
+                            <button type="button" class="faq-trigger" id="faqBtn4" aria-expanded="false" aria-controls="faqAns4">
                                 How does the free in-home consultation work?
                                 <span class="faq-icon" aria-hidden="true">+</span>
                             </button>
-                            <div class="faq-answer">
-                                Call (336) 263-1369 or (919) 381-0430, or submit the form below. We meet with your family at home at no cost to understand your loved one's routine, health needs, and questions. From there, our supervising RN builds a personalized plan of care and matches the right caregiver.
+                            <div class="faq-answer" id="faqAns4" role="region" aria-labelledby="faqBtn4">
+                                Call (336) 263-1369 or (919) 381-0430, or submit your details below. We meet with your family at home at no cost to understand your loved one's routine, health needs, and questions. From there, our supervising RN builds a personalized plan of care and matches the right caregiver.
                             </div>
                         </div>
 
                         <div class="faq-item">
-                            <button type="button" class="faq-trigger" aria-expanded="false">
+                            <button type="button" class="faq-trigger" id="faqBtn5" aria-expanded="false" aria-controls="faqAns5">
                                 Can we combine home aide visits with skilled nursing care?
                                 <span class="faq-icon" aria-hidden="true">+</span>
                             </button>
-                            <div class="faq-answer">
-                                Yes. Offering home aides and skilled nursing under one roof allows your supervising RN to coordinate daily assistance alongside clinical oversight, updating your family as needs change over time.
+                            <div class="faq-answer" id="faqAns5" role="region" aria-labelledby="faqBtn5">
+                                Yes. Offering in-home aides and skilled nursing under one roof allows your supervising RN to coordinate daily assistance alongside clinical oversight, updating your family as needs change over time.
                             </div>
                         </div>
                     </div>
@@ -3054,7 +3113,7 @@
 
                     <div class="consult-form-card reveal">
                         <h3>Request a Free In-Home Consultation</h3>
-                        <p>Share a few details below and our care coordination team will reach out promptly to schedule your visit.</p>
+                        <p>Fill out your details below, or call <a href="tel:+13362631369" style="color:var(--teal);font-weight:700;">(336) 263-1369</a> / <a href="tel:+19193810430" style="color:var(--teal);font-weight:700;">(919) 381-0430</a> to schedule right away.</p>
 
                         <form id="consultForm">
                             <div class="form-grid">
@@ -3072,28 +3131,14 @@
                                 </div>
                                 <div class="field">
                                     <label for="countyInput">North Carolina County *</label>
-                                    <select id="countyInput" name="countyInput" required>
-                                        <option value="">Select county...</option>
-                                        <option value="Alamance">Alamance County (Aide &amp; Nursing)</option>
-                                        <option value="Caswell">Caswell County (Aide &amp; Nursing)</option>
-                                        <option value="Chatham">Chatham County (Aide &amp; Nursing)</option>
-                                        <option value="Davidson">Davidson County (Aide &amp; Nursing)</option>
-                                        <option value="Durham">Durham County (Aide &amp; Nursing)</option>
-                                        <option value="Forsyth">Forsyth County (Aide &amp; Nursing)</option>
-                                        <option value="Guilford">Guilford County (Aide &amp; Nursing)</option>
-                                        <option value="Orange">Orange County (Aide &amp; Nursing)</option>
-                                        <option value="Randolph">Randolph County (Aide &amp; Nursing)</option>
-                                        <option value="Rockingham">Rockingham County (Aide &amp; Nursing)</option>
-                                        <option value="Wake">Wake County (Aide &amp; Nursing)</option>
-                                        <option value="Other NC County (Skilled Nursing)">Another NC County (Skilled Nursing)</option>
-                                    </select>
+                                    <select id="countyInput" name="countyInput" required></select>
                                 </div>
                                 <div class="field">
                                     <label for="serviceType">Service Needed</label>
                                     <select id="serviceType" name="serviceType">
-                                        <option value="Home aide services">Home aide services (companion, sitter, respite)</option>
+                                        <option value="In-home aide services">In-home aide (companion, sitter, respite)</option>
                                         <option value="Skilled nursing services">Skilled nursing services (RN care)</option>
-                                        <option value="Both home aide & nursing">Both home aide &amp; skilled nursing</option>
+                                        <option value="Both in-home aide & skilled nursing">Both in-home aide &amp; skilled nursing</option>
                                         <option value="RN guidance needed">Not sure — would like RN guidance</option>
                                     </select>
                                 </div>
@@ -3107,28 +3152,39 @@
                                     </select>
                                 </div>
                                 <div class="field form-full">
-                                    <label for="careNotes">Care Needs &amp; Preferred Callback Time</label>
-                                    <textarea id="careNotes" name="careNotes" placeholder="Tell us about your loved one's routine, schedule preferences, or questions for our supervising RN..."></textarea>
+                                    <label for="careNotes">General Schedule &amp; Preferred Callback Time</label>
+                                    <textarea id="careNotes" name="careNotes" placeholder="Share preferred days, hours, or callback times (no medical details needed online)..."></textarea>
                                 </div>
                             </div>
 
+                            <div class="service-availability-alert" id="serviceAvailabilityAlert" role="status" aria-live="polite"></div>
+
+                            <div class="form-hipaa-note">
+                                <strong>Privacy Note:</strong> Please do not enter sensitive medical diagnoses, medications, or SSNs online. Our RN will review clinical details privately by phone or during your free in-home visit.
+                            </div>
+
                             <div class="form-submit-row">
-                                <span class="form-privacy-note">No obligation. Calls &amp; emails kept confidential.</span>
-                                <button type="submit" class="btn btn-primary">Request Consultation</button>
+                                <span class="form-privacy-note">No obligation. See our <a href="privacy.html">Privacy Policy</a> &amp; <a href="terms.html">Terms</a>.</span>
+                                <button type="submit" class="btn btn-primary" id="consultSubmitBtn">Prepare Request</button>
                             </div>
                         </form>
 
                         <div class="form-confirmation" id="formConfirmation" aria-live="polite">
-                            <h4>Consultation Request Ready</h4>
+                            <h4 id="confirmTitle">Choose How to Send Your Request</h4>
                             <p id="confirmationSummary"></p>
                             <div class="confirm-actions">
-                                <a href="#" id="mailtoAction" class="btn btn-primary btn-sm">Send via Email App</a>
-                                <a href="tel:+13362631369" class="btn btn-navy btn-sm">Call (336) 263-1369</a>
-                                <a href="tel:+19193810430" class="btn btn-outline btn-sm">Call (919) 381-0430</a>
+                                <a href="#" id="whatsappAction" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Send via WhatsApp</a>
+                                <a href="#" id="mailtoAction" class="btn btn-navy btn-sm">Open Email App</a>
+                                <button type="button" id="copySummaryBtn" class="btn btn-outline btn-sm">Copy Summary</button>
+                                <a href="tel:+13362631369" class="btn btn-outline btn-sm">Call (336) 263-1369</a>
                                 <button type="button" id="resetFormBtn" class="btn btn-outline btn-sm">Edit Details</button>
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <div class="emergency-banner">
+                    <strong>Not for medical emergencies:</strong> Website inquiries and email are not monitored for emergency care. <strong>If you or a loved one are experiencing a medical emergency, call 911 immediately.</strong>
                 </div>
 
                 <!-- BURLINGTON OFFICE LOCATION MAP -->
@@ -3152,9 +3208,9 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="footer-logo-box">
-                        <img src="logo.jpeg" alt="Nextdoor Homecare LLC">
+                        <img src="logo.jpeg" alt="Nextdoor Homecare LLC" width="987" height="284" loading="lazy" decoding="async">
                     </div>
-                    <p><strong>Nextdoor Homecare LLC</strong> — Care close to home. Home aide and skilled nursing services for families across North Carolina, led by a registered nurse.</p>
+                    <p><strong>Nextdoor Homecare LLC</strong> — Care close to home. RN-owned home care offering in-home aide, companion, sitter, respite, and skilled nursing services across North Carolina.</p>
                 </div>
 
                 <div>
@@ -3170,12 +3226,12 @@
                 </div>
 
                 <div>
-                    <div class="footer-heading">Coverage</div>
+                    <div class="footer-heading">Standards &amp; Legal</div>
                     <ul class="footer-links">
-                        <li><a href="#service-area">Nursing: All NC counties</a></li>
-                        <li><a href="#service-area">Home aides: 11 Piedmont &amp; Triangle counties</a></li>
-                        <li><a href="#promise">RN-led oversight of every plan</a></li>
-                        <li><a href="#promise">10A NCAC 13J Licensed</a></li>
+                        <li><a href="#service-area">Nursing: All 100 NC counties</a></li>
+                        <li><a href="#service-area">In-home aides: 11 NC counties</a></li>
+                        <li><a href="privacy.html">Privacy &amp; Notice of Privacy Practices</a></li>
+                        <li><a href="terms.html">Terms &amp; Medical Disclaimer (911)</a></li>
                     </ul>
                 </div>
 
@@ -3191,8 +3247,8 @@
             </div>
 
             <div class="footer-bottom">
-                <span>&copy; 2026 Nextdoor Homecare LLC. All rights reserved.</span>
-                <span>North Carolina Licensed Home Care Agency (10A NCAC 13J) &bull; nextdoorhomecarellc.com</span>
+                <span>&copy; 2026 Nextdoor Homecare LLC. All rights reserved. For medical emergencies, call 911.</span>
+                <span>NC Home Care Licensure Rules (10A NCAC 13J) &bull; nextdoorhomecarellc.com</span>
             </div>
         </div>
     </footer>
@@ -3225,7 +3281,8 @@
 
     <script>
         (function () {
-            document.documentElement.classList.add('js-ready');
+            /* Set your Formspree / API endpoint here when ready (e.g. 'https://formspree.io/f/xxxxxxxx') */
+            const FORM_ENDPOINT = '';
 
             /* === STICKY HEADER SHADOW === */
             const siteHeader = document.getElementById('siteHeader');
@@ -3273,28 +3330,61 @@
                 localStorage.setItem('nextdoorTheme', next);
             });
 
-            /* === PHILOSOPHY TABS === */
-            const ethosTabs = document.querySelectorAll('.ethos-tab');
-            const ethosPanels = document.querySelectorAll('.ethos-panel');
-            ethosTabs.forEach((tab) => {
-                tab.addEventListener('click', () => {
-                    const target = tab.dataset.tab;
-                    ethosTabs.forEach((t) => {
-                        const active = t === tab;
-                        t.classList.toggle('active', active);
-                        t.setAttribute('aria-selected', String(active));
-                    });
-                    ethosPanels.forEach((panel) => {
-                        panel.classList.toggle('active', panel.id === 'tab-' + target);
-                    });
+            /* === PHILOSOPHY TABS WITH KEYBOARD NAVIGATION === */
+            const ethosTabs = Array.from(document.querySelectorAll('.ethos-tab'));
+            const ethosPanels = Array.from(document.querySelectorAll('.ethos-panel'));
+            const activateEthosTab = (tab, moveFocus) => {
+                const target = tab.dataset.tab;
+                ethosTabs.forEach((t) => {
+                    const active = t === tab;
+                    t.classList.toggle('active', active);
+                    t.setAttribute('aria-selected', String(active));
+                    t.setAttribute('tabindex', active ? '0' : '-1');
+                });
+                ethosPanels.forEach((panel) => {
+                    const show = panel.id === 'tab-' + target;
+                    panel.classList.toggle('active', show);
+                    panel.hidden = !show;
+                });
+                if (moveFocus) tab.focus();
+            };
+
+            ethosTabs.forEach((tab, idx) => {
+                tab.addEventListener('click', () => activateEthosTab(tab, false));
+                tab.addEventListener('keydown', (e) => {
+                    let nextIdx = null;
+                    if (e.key === 'ArrowRight') nextIdx = (idx + 1) % ethosTabs.length;
+                    else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + ethosTabs.length) % ethosTabs.length;
+                    else if (e.key === 'Home') nextIdx = 0;
+                    else if (e.key === 'End') nextIdx = ethosTabs.length - 1;
+                    if (nextIdx !== null) {
+                        e.preventDefault();
+                        activateEthosTab(ethosTabs[nextIdx], true);
+                    }
                 });
             });
 
-            /* === INTERACTIVE COUNTY CHECKER === */
-            const homeAideCounties = new Set([
+            /* === ALL 100 NC COUNTIES + COVERAGE & FORM LOGIC === */
+            const homeAideCountiesList = [
                 'Alamance', 'Caswell', 'Chatham', 'Davidson', 'Durham',
                 'Forsyth', 'Guilford', 'Orange', 'Randolph', 'Rockingham', 'Wake'
-            ]);
+            ];
+            const homeAideCounties = new Set(homeAideCountiesList);
+            const otherNcCountiesList = [
+                'Alexander', 'Alleghany', 'Anson', 'Ashe', 'Avery', 'Beaufort', 'Bertie', 'Bladen',
+                'Brunswick', 'Buncombe', 'Burke', 'Cabarrus', 'Caldwell', 'Camden', 'Carteret',
+                'Catawba', 'Cherokee', 'Chowan', 'Clay', 'Cleveland', 'Columbus', 'Craven',
+                'Cumberland', 'Currituck', 'Dare', 'Davie', 'Duplin', 'Edgecombe', 'Franklin',
+                'Gaston', 'Gates', 'Graham', 'Granville', 'Greene', 'Halifax', 'Harnett', 'Haywood',
+                'Henderson', 'Hertford', 'Hoke', 'Hyde', 'Iredell', 'Jackson', 'Johnston', 'Jones',
+                'Lee', 'Lenoir', 'Lincoln', 'Macon', 'Madison', 'Martin', 'McDowell', 'Mecklenburg',
+                'Mitchell', 'Montgomery', 'Moore', 'Nash', 'New Hanover', 'Northampton', 'Onslow',
+                'Pamlico', 'Pasquotank', 'Pender', 'Perquimans', 'Person', 'Pitt', 'Polk',
+                'Richmond', 'Robeson', 'Rowan', 'Rutherford', 'Sampson', 'Scotland', 'Stanly',
+                'Stokes', 'Surry', 'Swain', 'Transylvania', 'Tyrrell', 'Union', 'Vance', 'Warren',
+                'Washington', 'Watauga', 'Wayne', 'Wilkes', 'Wilson', 'Yadkin', 'Yancey'
+            ];
+
             const countyChips = document.querySelectorAll('.county-chip');
             const countySelect = document.getElementById('countyLookupSelect');
             const coverageResult = document.getElementById('coverageResult');
@@ -3302,34 +3392,109 @@
             const coverageDescription = document.getElementById('coverageDescription');
             const coverageBookBtn = document.getElementById('coverageBookBtn');
             const formCountySelect = document.getElementById('countyInput');
+            const serviceTypeSelect = document.getElementById('serviceType');
+            const serviceAvailabilityAlert = document.getElementById('serviceAvailabilityAlert');
+
+            const populateCountyDropdown = (selectEl, includePlaceholder) => {
+                if (!selectEl) return;
+                selectEl.textContent = '';
+                if (includePlaceholder) {
+                    const ph = document.createElement('option');
+                    ph.value = '';
+                    ph.textContent = 'Select your NC county...';
+                    selectEl.appendChild(ph);
+                }
+                const gCore = document.createElement('optgroup');
+                gCore.label = '11 Counties — In-Home Aide & Skilled Nursing';
+                homeAideCountiesList.forEach((c) => {
+                    const opt = document.createElement('option');
+                    opt.value = c;
+                    opt.textContent = `${c} County (In-Home Aide & Nursing)`;
+                    gCore.appendChild(opt);
+                });
+                selectEl.appendChild(gCore);
+
+                const gOther = document.createElement('optgroup');
+                gOther.label = '89 Other NC Counties — Skilled Nursing Statewide';
+                otherNcCountiesList.forEach((c) => {
+                    const opt = document.createElement('option');
+                    opt.value = c;
+                    opt.textContent = `${c} County (Skilled Nursing Only)`;
+                    gOther.appendChild(opt);
+                });
+                selectEl.appendChild(gOther);
+            };
+
+            populateCountyDropdown(countySelect, false);
+            populateCountyDropdown(formCountySelect, true);
+            if (countySelect) countySelect.value = 'Alamance';
+            if (formCountySelect) formCountySelect.value = 'Alamance';
+
+            const syncServiceOptionsForCounty = (county) => {
+                if (!serviceTypeSelect || !serviceAvailabilityAlert) return;
+                const aideOption = serviceTypeSelect.querySelector('option[value="In-home aide services"]');
+                const bothOption = serviceTypeSelect.querySelector('option[value="Both in-home aide & skilled nursing"]');
+
+                if (!county || homeAideCounties.has(county)) {
+                    if (aideOption) aideOption.disabled = false;
+                    if (bothOption) bothOption.disabled = false;
+                    serviceAvailabilityAlert.classList.remove('visible');
+                    serviceAvailabilityAlert.textContent = '';
+                    return;
+                }
+
+                if (aideOption) aideOption.disabled = true;
+                if (bothOption) bothOption.disabled = true;
+
+                if (
+                    serviceTypeSelect.value === 'In-home aide services' ||
+                    serviceTypeSelect.value === 'Both in-home aide & skilled nursing'
+                ) {
+                    serviceTypeSelect.value = 'Skilled nursing services';
+                }
+
+                serviceAvailabilityAlert.textContent = `In-home aide services cover 11 Piedmont & Triangle counties. In ${county} County, RN-led Skilled Nursing is available statewide — we updated your service selection accordingly.`;
+                serviceAvailabilityAlert.classList.add('visible');
+            };
 
             const updateCoverage = (county) => {
+                if (!county) return;
                 countyChips.forEach((chip) => {
                     chip.classList.toggle('active', chip.dataset.county === county);
                 });
-                if (countySelect.value !== county) {
-                    countySelect.value = homeAideCounties.has(county) ? county : 'Other NC';
+                if (countySelect && countySelect.value !== county) {
+                    countySelect.value = county;
                 }
 
                 if (homeAideCounties.has(county)) {
                     coverageResult.classList.remove('nursing-only');
-                    coverageStatus.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Full Coverage: Home Aides &amp; Nursing';
-                    coverageDescription.innerHTML = `Both <strong>RN-led Skilled Nursing</strong> and <strong>Home Aide Services</strong> are available in <strong>${county} County</strong>.`;
+                    coverageStatus.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Full Coverage: In-Home Aides &amp; Nursing';
+                    coverageDescription.innerHTML = `Both <strong>RN-led Skilled Nursing</strong> and <strong>In-Home Aide Services</strong> are available in <strong>${county} County</strong>.`;
                     coverageBookBtn.textContent = `Request ${county} Consult`;
-                    if (formCountySelect) formCountySelect.value = county;
                 } else {
                     coverageResult.classList.add('nursing-only');
                     coverageStatus.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg> Statewide Skilled Nursing Available';
-                    coverageDescription.innerHTML = 'Our <strong>Registered Nurses</strong> deliver skilled nursing across <strong>all North Carolina counties</strong>. Call (336) 263-1369 or (919) 381-0430 to discuss nursing support or nearby options.';
-                    coverageBookBtn.textContent = 'Request Nursing Consult';
-                    if (formCountySelect) formCountySelect.value = 'Other NC County (Skilled Nursing)';
+                    coverageDescription.innerHTML = `Our <strong>Registered Nurses</strong> deliver skilled nursing in <strong>${county} County</strong> and across all 100 NC counties. In-home aides cover 11 nearby counties.`;
+                    coverageBookBtn.textContent = `Request ${county} Nursing`;
+                }
+
+                if (formCountySelect) {
+                    formCountySelect.value = county;
+                    syncServiceOptionsForCounty(county);
                 }
             };
 
             countyChips.forEach((chip) => {
                 chip.addEventListener('click', () => updateCoverage(chip.dataset.county));
             });
-            countySelect.addEventListener('change', (e) => updateCoverage(e.target.value));
+            if (countySelect) {
+                countySelect.addEventListener('change', (e) => updateCoverage(e.target.value));
+            }
+            if (formCountySelect) {
+                formCountySelect.addEventListener('change', (e) => {
+                    syncServiceOptionsForCounty(e.target.value);
+                });
+            }
 
             /* === FAQ ACCORDION === */
             document.querySelectorAll('.faq-trigger').forEach((trigger) => {
@@ -3347,41 +3512,41 @@
                 });
             });
 
-            /* === SERVICE DETAILS MODAL === */
+            /* === SERVICE DETAILS MODAL WITH FOCUS TRAP === */
             const serviceDetails = {
                 aide: {
-                    eyebrow: 'Home Aide Services • 11 NC Counties',
-                    title: 'Home Aide Services',
-                    summary: 'Companion care, sitter services, and respite care across Alamance, Caswell, Chatham, Davidson, Durham, Forsyth, Guilford, Orange, Randolph, Rockingham, and Wake counties — always overseen by a supervising RN.',
+                    eyebrow: 'In-Home Aide Services • 11 NC Counties',
+                    title: 'In-Home Aide Services',
+                    summary: 'In-home aide, companion care, sitter services, and respite care across Alamance, Caswell, Chatham, Davidson, Durham, Forsyth, Guilford, Orange, Randolph, Rockingham, and Wake counties — always overseen by a supervising RN.',
                     points: [
                         'Companion care, conversation, and meaningful daily engagement',
                         'Sitter services, safety awareness, and consistent supervision at home',
                         'Nutritious meal preparation, kitchen tidying, and light housekeeping',
                         'Scheduled respite care giving family caregivers reliable relief',
-                        'Competency-checked caregivers matched to your loved one\'s routine'
+                        'Screened, trained caregivers matched to your loved one\'s routine'
                     ]
                 },
                 nursing: {
                     eyebrow: 'Skilled Nursing • All 100 NC Counties',
                     title: 'Nursing Services',
-                    summary: 'Skilled nursing care delivered by our registered nurses throughout every county in North Carolina, grounded in acute and medical-surgical nursing experience.',
+                    summary: 'Skilled nursing care delivered by our registered nurses across every county in North Carolina, grounded in acute and medical-surgical nursing standards.',
                     points: [
-                        'Medication administration support, reconciliation, and clinical monitoring',
+                        'Medication management support and clinical health monitoring',
                         'Wound care, dressing changes, and post-operative recovery guidance',
                         'Clinical assessments and coordination with your physicians',
                         'Support for seniors, adults, and children with ongoing clinical needs',
-                        'Available across every North Carolina county'
+                        'Available across all 100 North Carolina counties'
                     ]
                 },
                 oversight: {
                     eyebrow: 'Clinical Direction • Every Client Plan',
                     title: 'RN-Led Oversight',
-                    summary: 'Every client\'s plan of care at Nextdoor Homecare LLC is directed by a supervising registered nurse — whether your family needs a home aide, a skilled nurse, or both.',
+                    summary: 'As an RN-owned agency, a supervising registered nurse oversees every client\'s plan of care at Nextdoor Homecare LLC — whether your family needs an in-home aide, a nurse, or both.',
                     points: [
-                        'Free in-home consultation to assess health, safety, and routine preferences',
-                        'Individualized care plan compliant with 10A NCAC 13J licensure standards',
-                        'Thoughtful caregiver matching and hands-on competency verification',
-                        'Ongoing RN check-ins so the care plan evolves as your loved one\'s needs change'
+                        'Free in-home consultation to assess needs, safety, and routine preferences',
+                        'Individualized care plan aligned with NC Home Care Licensure Rules (10A NCAC 13J)',
+                        'Thoughtful caregiver matching and competency verification',
+                        'Ongoing RN check-ins so the care plan stays a good fit over time'
                     ]
                 }
             };
@@ -3395,6 +3560,10 @@
             const modalDismissBtn = document.getElementById('modalDismissBtn');
             const modalConsultBtn = document.getElementById('modalConsultBtn');
             let lastFocusedTrigger = null;
+
+            const getModalFocusables = () => Array.from(
+                modal.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+            );
 
             const openServiceModal = (key, triggerEl) => {
                 const info = serviceDetails[key];
@@ -3431,17 +3600,43 @@
                 if (e.target === modal) closeServiceModal();
             });
             document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && modal.classList.contains('open')) closeServiceModal();
+                if (!modal.classList.contains('open')) return;
+                if (e.key === 'Escape') {
+                    closeServiceModal();
+                    return;
+                }
+                if (e.key === 'Tab') {
+                    const focusables = getModalFocusables();
+                    if (!focusables.length) return;
+                    const first = focusables[0];
+                    const last = focusables[focusables.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
             });
 
             /* === CONSULTATION FORM HANDLER === */
             const consultForm = document.getElementById('consultForm');
+            const consultSubmitBtn = document.getElementById('consultSubmitBtn');
             const formConfirmation = document.getElementById('formConfirmation');
+            const confirmTitle = document.getElementById('confirmTitle');
             const confirmationSummary = document.getElementById('confirmationSummary');
+            const whatsappAction = document.getElementById('whatsappAction');
             const mailtoAction = document.getElementById('mailtoAction');
+            const copySummaryBtn = document.getElementById('copySummaryBtn');
             const resetFormBtn = document.getElementById('resetFormBtn');
+            let lastPlainSummary = '';
 
-            consultForm.addEventListener('submit', (e) => {
+            if (FORM_ENDPOINT && consultSubmitBtn) {
+                consultSubmitBtn.textContent = 'Request Consultation';
+            }
+
+            consultForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
                 const name = document.getElementById('fullName').value.trim();
                 const phone = document.getElementById('phoneInput').value.trim();
@@ -3451,40 +3646,79 @@
                 const recipient = document.getElementById('recipientType').value;
                 const notes = document.getElementById('careNotes').value.trim();
 
-                const subject = encodeURIComponent(`Free Consultation Request - ${name} (${county})`);
                 const bodyText = [
+                    'Free Consultation Request — Nextdoor Homecare LLC',
                     `Name: ${name}`,
                     `Phone: ${phone}`,
                     `Email: ${email}`,
-                    `County: ${county}`,
+                    `NC County: ${county}`,
                     `Service Needed: ${service}`,
                     `Who Care Is For: ${recipient}`,
-                    `Notes: ${notes || 'None provided'}`
+                    `Schedule / Notes: ${notes || 'None provided'}`
                 ].join('\n');
+                lastPlainSummary = bodyText;
 
+                const subject = encodeURIComponent(`Free Consultation Request - ${name} (${county} County)`);
                 mailtoAction.href = `mailto:nextdoorhomecarellc@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyText)}`;
-                confirmationSummary.textContent = '';
+                whatsappAction.href = `https://wa.me/13362631369?text=${encodeURIComponent(bodyText)}`;
+                copySummaryBtn.textContent = 'Copy Summary';
+
                 const addStrong = (txt) => {
                     const s = document.createElement('strong');
                     s.textContent = txt;
                     return s;
                 };
+
+                if (FORM_ENDPOINT) {
+                    consultSubmitBtn.disabled = true;
+                    consultSubmitBtn.textContent = 'Sending...';
+                    try {
+                        const res = await fetch(FORM_ENDPOINT, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                            body: JSON.stringify({ name, phone, email, county, service, recipient, notes })
+                        });
+                        if (res.ok) {
+                            confirmTitle.textContent = 'Consultation Request Sent';
+                            confirmationSummary.textContent = '';
+                            confirmationSummary.append(
+                                'Thank you, ', addStrong(name), '. Your inquiry for ', addStrong(service),
+                                ' in ', addStrong(county + ' County'), ' has been sent to our care coordination team.'
+                            );
+                            consultForm.style.display = 'none';
+                            formConfirmation.classList.add('active');
+                            return;
+                        }
+                    } catch (_) {
+                        /* Fall back cleanly to manual send options */
+                    } finally {
+                        consultSubmitBtn.disabled = false;
+                        consultSubmitBtn.textContent = 'Request Consultation';
+                    }
+                }
+
+                confirmTitle.textContent = 'Choose How to Send Your Request';
+                confirmationSummary.textContent = '';
                 confirmationSummary.append(
-                    'Thank you, ',
-                    addStrong(name),
-                    '. Your request for ',
-                    addStrong(service),
-                    ` (${recipient}) in `,
-                    addStrong(county),
-                    ' is ready. Click ',
-                    addStrong('Send via Email App'),
-                    ' to deliver your details straight to ',
-                    addStrong('nextdoorhomecarellc@gmail.com'),
-                    ', or call us directly for immediate scheduling.'
+                    'Thank you, ', addStrong(name), '. Your consultation details for ',
+                    addStrong(service), ` (${recipient}) in `, addStrong(county + ' County'),
+                    ' are prepared below. Tap ', addStrong('Send via WhatsApp'), ', ',
+                    addStrong('Open Email App'), ', or ', addStrong('Copy Summary'),
+                    ' to deliver them, or call ', addStrong('(336) 263-1369'), ' directly.'
                 );
 
                 consultForm.style.display = 'none';
                 formConfirmation.classList.add('active');
+            });
+
+            copySummaryBtn.addEventListener('click', async () => {
+                if (!lastPlainSummary) return;
+                try {
+                    await navigator.clipboard.writeText(lastPlainSummary);
+                    copySummaryBtn.textContent = 'Copied!';
+                } catch (_) {
+                    copySummaryBtn.textContent = 'Select & Copy Manually';
+                }
             });
 
             resetFormBtn.addEventListener('click', () => {
@@ -3492,22 +3726,7 @@
                 consultForm.style.display = 'block';
             });
 
-            /* === SCROLL SPY & REVEAL === */
-            const revealEls = document.querySelectorAll('.reveal');
-            if ('IntersectionObserver' in window) {
-                const revealObs = new IntersectionObserver((entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('visible');
-                            revealObs.unobserve(entry.target);
-                        }
-                    });
-                }, { threshold: 0.12 });
-                revealEls.forEach((el) => revealObs.observe(el));
-            } else {
-                revealEls.forEach((el) => el.classList.add('visible'));
-            }
-
+            /* === SCROLL SPY === */
             const navAnchors = document.querySelectorAll('.nav-links a');
             const trackedSections = Array.from(document.querySelectorAll('section[id]'));
             const updateNavActive = () => {
